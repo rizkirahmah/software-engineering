@@ -1,0 +1,74 @@
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#000000;
+color:#ffffff;
+}
+
+header{
+background:#000000;
+color:#ff4da6;
+text-align:center;
+padding:30px;
+border-bottom:3px solid #ff4da6;
+}
+
+nav{
+background:#111111;
+text-align:center;
+padding:15px;
+}
+
+nav a{
+color:#ff4da6;
+margin:15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+color:white;
+}
+
+.main{
+padding:40px;
+text-align:center;
+}
+
+button{
+padding:12px 25px;
+background:#ff4da6;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+font-weight:bold;
+}
+
+button:hover{
+background:#ff1a8c;
+}
+
+.team{
+padding:40px;
+text-align:center;
+}
+
+.member{
+display:inline-block;
+background:#111111;
+padding:20px;
+margin:10px;
+width:160px;
+border-radius:8px;
+border:2px solid #ff4da6;
+}
+
+footer{
+background:#000000;
+color:#ff4da6;
+text-align:center;
+padding:15px;
+margin-top:40px;
+border-top:2px solid #ff4da6;
+}
